@@ -111,16 +111,26 @@ processing, risk assessment and approval workflows.
 
 </div>
 
+
 ---
 
-## 🌐 3D Contribution Graph
+## 🐍 Contribution Snake
 
 <div align="center">
 
-<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution graph" />
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/khushiarc/khushiarc/output/github-snake-dark.svg"
+  />
+  <img
+    alt="Animated GitHub contribution snake"
+    src="https://raw.githubusercontent.com/khushiarc/khushiarc/output/github-snake.svg"
+    width="100%"
+  />
+</picture>
 
 </div>
-
 ---
 
 ## 🌱 Currently Exploring

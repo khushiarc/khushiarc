@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="700" height="300" viewBox="0 0 700 300">
+
+  <rect width="700" height="300" rx="14" fill="#0d1117"/>
+  <rect width="700" height="38" rx="14" fill="#21262d"/>
+
+  <circle cx="22" cy="19" r="6" fill="#ff5f56"/>
+  <circle cx="42" cy="19" r="6" fill="#ffbd2e"/>
+  <circle cx="62" cy="19" r="6" fill="#27c93f"/>
+
+  <text x="350" y="24" text-anchor="middle"
+        fill="#8b949e" font-family="monospace" font-size="13">
+    khushi@developer
+  </text>
+
+  <g font-family="monospace" font-size="17">
+    <text x="25" y="70" fill="#a78bfa">
+      ➜ ~ whoami
+    </text>
+
+    <text x="25" y="100" fill="#58a6ff">
+      Khushi Halijole
+    </text>
+
+    <text x="25" y="135" fill="#a78bfa">
+      ➜ ~ cat developer.json
+    </text>
+
+    <g fill="#c9d1d9">
+      <text x="25" y="165">Role: Full Stack Developer</text>
+      <text x="25" y="190">Focus: AI &amp; Agentic Systems</text>
+      <text x="25" y="215">Stack: MERN, Python, FastAPI</text>
+      <text x="25" y="240">Projects: ResolveIT | NEXUS AI</text>
+    </g>
+
+    <text x="25" y="275" fill="#7ee787">
+      ➜ Status: Building &amp; Learning
+      <animate attributeName="opacity"
+               values="1;0.5;1" dur="2s"
+               repeatCount="indefinite"/>
+    </text>
+  </g>
+</svg>

@@ -50,7 +50,14 @@
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-### AI & Tools
+### AI & Machine Learning
+
+[![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)](https://www.tensorflow.org/)
+[![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)](https://keras.io/)
+[![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)](https://pytorch.org/)
+[![Gemini API](https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)](https://ai.google.dev/)
+
+### Tools
 
 ![Gemini](https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -81,6 +88,27 @@ support, ticket management and issue resolution.
 
 ---
 
+### 🚕 RL-Taxi-v3 Explorer
+
+**Deep Reinforcement Learning | Autonomous AI Agent**
+
+An intelligent reinforcement learning agent that learns to
+navigate a 5×5 grid, pick up passengers and drop them off
+efficiently using Deep Q-Learning (DQN).
+
+- 🧠 Neural network-based Q-value approximation
+- 🎯 Epsilon-greedy exploration and exploitation
+- 🚕 Autonomous passenger pickup and drop-off
+- 📈 Reward optimization and performance tracking
+- 📊 Reward-per-episode learning curve visualization
+
+**Tech Stack:** Python, Gymnasium, Deep Q-Networks, Reinforcement Learning, TensorFlow, Keras
+
+
+[![Source Code](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/khushiarc/RL-Taxi-v3-Explorer)
+
+---
+
 ### 🤖 NEXUS AI
 
 **Agentic AI Enterprise Process Automation**
@@ -96,6 +124,9 @@ processing, risk assessment and approval workflows.
 
 **Tech Stack:** Python, Gemini API, FastAPI, Streamlit, SQLite
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+
+[![Source Code](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/khushiarc/NEXUS-AI-Invoice-Automation)
 ---
 
 ## 📊 GitHub Analytics

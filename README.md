@@ -145,31 +145,27 @@ processing, risk assessment and approval workflows.
 
 ---
 
+---
+
 ## 🤝 Connect With Me
 
 <div align="center">
 
-<a href="YOUR_LINKEDIN_URL">
+<a href="https://linkedin.com/in/khushi-halijole-23965927b">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
-
 <a href="https://github.com/khushiarc">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
-
 
 <br/><br/>
 
 ![Profile Views](https://komarev.com/ghpvc/?username=khushiarc&label=Profile%20Views&color=8b5cf6&style=flat-square)
 
-
-</div>
-
-
-
-### Thanks for visiting my profile! ✨
+### ✨ Thanks for visiting my profile!
 
 *Building, learning and solving problems one commit at a time.*
+
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,100:00C9FF&height=120&section=footer" />
 
